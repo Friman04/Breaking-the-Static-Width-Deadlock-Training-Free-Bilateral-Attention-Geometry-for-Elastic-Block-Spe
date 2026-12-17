@@ -1,2 +1,2 @@
 # BiFlex
-BiFlex research project
+paper ARXIV
